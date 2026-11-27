@@ -4,7 +4,7 @@ Overleaf-ready LaTeX templates for **ICML**, **ACL**, and **IJCAI**. Each folder
 
 | Conference | Folder | Template version | Main file | Source |
 |---|---|---|---|---|
-| ICML  | [`ICML/`](ICML)   | ICML 2026 (latest released; update when ICML 2027 is published) | `example_paper.tex` | https://icml.cc/Conferences/2026/AuthorInstructions |
+| ICML  | [`ICML/`](ICML)   | ICML 2027 | `example_paper.tex` | https://icml.cc/Conferences/2027/AuthorInstructions |
 | ACL   | [`ACL/`](ACL)     | `*ACL` style files (acl-org, latest) | `acl_latex.tex` | https://github.com/acl-org/acl-style-files |
 | IJCAI | [`IJCAI/`](IJCAI) | IJCAI-27 | `ijcai27.tex` | https://www.ijcai.org/authors_kit |
 
@@ -19,4 +19,4 @@ Alternatively, with Overleaf's GitHub sync, import this repo and use the subfold
 ## Notes
 
 - Templates are redistributed unchanged from the official sources; copyright and licenses belong to their respective organizers. Always check the official call for papers for the current year's formatting rules before submitting.
-- ICML 2027 and ACL 2027 templates may be released later; replace the folder contents when they are available.
+- ACL 2027 templates may be released later; replace the folder contents when they are available.
